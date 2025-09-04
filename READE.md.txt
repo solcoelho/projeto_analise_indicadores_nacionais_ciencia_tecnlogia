@@ -1,0 +1,1 @@
+# Projeto de Análise dos Indicadores Nacionais de Ciência e Tecnologia entre os anos de 2022 a 2024
